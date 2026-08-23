@@ -123,7 +123,7 @@ nav ul a:hover {
   font-size: 20px;
 }
 
-/* hero */
+/* hero - 关键修改：所有元素固定位置 */
 header {
   min-height: 100vh;
   display: flex;
@@ -153,8 +153,13 @@ header::before {
 
 header .wrap {
   position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 70vh;
 }
 
+/* 标签 - 固定 */
 .tag {
   display: inline-block;
   font-size: 13px;
@@ -163,13 +168,17 @@ header .wrap {
   padding: 4px 14px;
   border-radius: 99px;
   margin-bottom: 24px;
+  flex-shrink: 0;
 }
 
+/* 标题 - 固定 */
 h1 {
   font-size: clamp(38px, 7vw, 72px);
   line-height: 1.15;
   font-weight: 800;
   letter-spacing: 1px;
+  flex-shrink: 0;
+  margin-bottom: 22px;
 }
 
 h1 span {
@@ -179,12 +188,15 @@ h1 span {
   color: transparent;
 }
 
-/* ===== 关键修改：打字机容器固定高度 ===== */
+/* 打字机容器 - 完全固定高度，不会抖动 */
 .typer-wrapper {
-  height: 3.4em;        /* 固定高度，防止布局抖动 */
+  height: 3.4em;
+  min-height: 3.4em;
+  max-height: 3.4em;
   display: flex;
-  align-items: center;  /* 垂直居中 */
-  margin: 22px 0 36px;
+  align-items: center;
+  flex-shrink: 0;
+  margin-bottom: 36px;
 }
 
 .sub {
@@ -192,9 +204,8 @@ h1 span {
   max-width: 560px;
   font-size: 17px;
   line-height: 1.7;
-  margin: 0;            /* 移除默认margin */
-  min-height: 0;        /* 重置min-height */
-  height: auto;         /* 让内容自适应，但父容器已固定高度 */
+  margin: 0;
+  padding: 0;
 }
 
 .caret {
@@ -209,10 +220,12 @@ h1 span {
   50% { opacity: 0; }
 }
 
+/* 按钮 - 固定 */
 .btns {
   display: flex;
   gap: 16px;
   flex-wrap: wrap;
+  flex-shrink: 0;
 }
 
 .btn {
