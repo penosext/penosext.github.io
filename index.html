@@ -4,8 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>POSC · PenOS 开放研究社区</title>
+  <!-- Google Material Icons -->
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
   <!-- 独立CSS文件 -->
-  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <!-- 导航栏 -->
@@ -18,7 +20,9 @@
         <li><a href="#projects">项目</a></li>
         <li><a href="#community">加入</a></li>
       </ul>
-      <button id="theme-btn" aria-label="切换主题">🌙</button>
+      <button id="theme-btn" aria-label="切换主题">
+        <span class="material-icons" style="font-size:20px;">dark_mode</span>
+      </button>
     </div>
   </nav>
 
@@ -43,22 +47,22 @@
       <p class="sec-d">不是破解，是研究与再创造。</p>
       <div class="cards">
         <div class="card">
-          <div class="ic">🔬</div>
+          <div class="ic"><span class="material-icons">science</span></div>
           <h3>系统研究</h3>
           <p>分析 PenOS 的系统架构与应用机制，整理文档与教程，沉淀可复用的技术知识。</p>
         </div>
         <div class="card">
-          <div class="ic">🧩</div>
+          <div class="ic"><span class="material-icons">extension</span></div>
           <h3>miniapp 开发</h3>
           <p>基于官方 miniapp 框架开发第三方应用，扩展词典笔的能力边界，欢迎更多人一起参与。</p>
         </div>
         <div class="card">
-          <div class="ic">🛠️</div>
+          <div class="ic"><span class="material-icons">build</span></div>
           <h3>工具链</h3>
           <p>提供我们自用的逆向与调试工具，附带详细说明。工具给你，思路靠你自己。</p>
         </div>
         <div class="card">
-          <div class="ic">🤝</div>
+          <div class="ic"><span class="material-icons">favorite</span></div>
           <h3>开源公益</h3>
           <p>所有成果开源共享，不盈利、不收费。海内存知己，天涯若比邻。</p>
         </div>
@@ -81,7 +85,7 @@
     </div>
   </section>
 
-  <!-- 项目区域：通过 GitHub API 动态渲染 -->
+  <!-- 项目区域 -->
   <section id="projects">
     <div class="wrap">
       <h2 class="sec-h">项目</h2>
@@ -118,6 +122,6 @@
   </footer>
 
   <!-- 独立JavaScript文件 -->
-  <script src="./js/script.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>

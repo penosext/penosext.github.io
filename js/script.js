@@ -1,4 +1,3 @@
-// script.js
 (function() {
   // 打字机效果
   var lines = [
@@ -39,7 +38,10 @@
 
   function applyTheme(t) {
     root.setAttribute('data-theme', t);
-    btn.textContent = t === 'light' ? '☀️' : '🌙';
+    var icon = btn.querySelector('.material-icons');
+    if (icon) {
+      icon.textContent = t === 'light' ? 'light_mode' : 'dark_mode';
+    }
     try { localStorage.setItem('posc-theme', t); } catch (_) {}
   }
 
@@ -56,11 +58,14 @@
   };
 })();
 
-// 从 GitHub API 获取 penosext 组织的公开仓库
+// 从 GitHub API 获取 penosext 组织的公开仓库（屏蔽指定仓库）
 (function() {
   var container = document.getElementById('repo-container');
   var org = 'penosext';
   var apiUrl = 'https://api.github.com/orgs/' + org + '/repos?sort=updated&per_page=20';
+  
+  // 要屏蔽的仓库名列表
+  var blockedRepos = ['youdao-pen-loli', 'YDpen-3rd-applist'];
 
   fetch(apiUrl)
     .then(function(response) {
@@ -75,8 +80,18 @@
         return;
       }
 
+      // 过滤掉被屏蔽的仓库
+      var filteredData = data.filter(function(repo) {
+        return !blockedRepos.includes(repo.name);
+      });
+
+      if (filteredData.length === 0) {
+        container.innerHTML = '<div class="repo-loading">✨ 暂无可见的公开仓库</div>';
+        return;
+      }
+
       var html = '';
-      data.forEach(function(repo) {
+      filteredData.forEach(function(repo) {
         var desc = repo.description || '暂无描述';
         if (desc.length > 120) desc = desc.slice(0, 120) + '…';
         var starCount = repo.stargazers_count || 0;
