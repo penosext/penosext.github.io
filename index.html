@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>POSC · PenOS 开放研究社区</title>
+  <!-- 独立CSS文件 -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 导航栏 -->
+  <nav>
+    <div class="wrap">
+      <a class="logo" href="#">POSC</a>
+      <ul>
+        <li><a href="#about">关于</a></li>
+        <li><a href="#principles">纲领</a></li>
+        <li><a href="#projects">项目</a></li>
+        <li><a href="#community">加入</a></li>
+      </ul>
+      <button id="theme-btn" aria-label="切换主题">🌙</button>
+    </div>
+  </nav>
+
+  <!-- 首屏 Hero -->
+  <header>
+    <div class="grid-bg"></div>
+    <div class="wrap">
+      <span class="tag">PenOS 开放研究社区</span>
+      <h1>探索词典笔的<br><span>另一种可能</span></h1>
+      <p class="sub"><span id="typer"></span><span class="caret">|</span></p>
+      <div class="btns">
+        <a class="btn btn-p" href="#community">加入社区</a>
+        <a class="btn btn-g" href="#projects">看看项目</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- 关于我们 -->
+  <section id="about">
+    <div class="wrap">
+      <h2 class="sec-h">我们在做什么</h2>
+      <p class="sec-d">不是破解，是研究与再创造。</p>
+      <div class="cards">
+        <div class="card">
+          <div class="ic">🔬</div>
+          <h3>系统研究</h3>
+          <p>分析 PenOS 的系统架构与应用机制，整理文档与教程，沉淀可复用的技术知识。</p>
+        </div>
+        <div class="card">
+          <div class="ic">🧩</div>
+          <h3>miniapp 开发</h3>
+          <p>基于官方 miniapp 框架开发第三方应用，扩展词典笔的能力边界，欢迎更多人一起参与。</p>
+        </div>
+        <div class="card">
+          <div class="ic">🛠️</div>
+          <h3>工具链</h3>
+          <p>提供我们自用的逆向与调试工具，附带详细说明。工具给你，思路靠你自己。</p>
+        </div>
+        <div class="card">
+          <div class="ic">🤝</div>
+          <h3>开源公益</h3>
+          <p>所有成果开源共享，不盈利、不收费。海内存知己，天涯若比邻。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 社区纲领 -->
+  <section id="principles" style="background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <h2 class="sec-h">社区纲领</h2>
+      <p class="sec-d">五条准则，简单直接。</p>
+      <div class="cards prin">
+        <div class="card"><h3>勤动脑</h3><p>先思考，再提问。常识性问题请自行搜索。</p></div>
+        <div class="card"><h3>善动手</h3><p>工具自备，教程先读。灵巧的双手胜过千言万语。</p></div>
+        <div class="card"><h3>AI 好帮手</h3><p>善用 AI，但不要当甩手掌柜。</p></div>
+        <div class="card"><h3>文明交流</h3><p>不骂人，不说脏话，互相尊重。</p></div>
+        <div class="card"><h3>工具自取</h3><p>所需工具请上网自行搜索下载。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 项目区域：通过 GitHub API 动态渲染 -->
+  <section id="projects">
+    <div class="wrap">
+      <h2 class="sec-h">项目</h2>
+      <p class="sec-d">来自 <a href="https://github.com/penosext" target="_blank" style="color:var(--acc);">github.com/penosext</a> 的公开仓库</p>
+      <div class="proj" id="repo-container">
+        <div class="repo-loading">⏳ 正在加载仓库列表 ...</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 社区加入 -->
+  <section id="community" class="comm">
+    <div class="wrap comm-grid">
+      <div>
+        <h2 class="sec-h">加入我们</h2>
+        <p class="sec-d">QQ 群，唯一入口。</p>
+        <div class="qq">1004342178</div>
+        <p class="note">加群前请先阅读教程。我们无义务教授工具的基础用法。</p>
+      </div>
+      <ul class="rules">
+        <li><b>入群须知</b> — 凡事先看教程，不会问 AI，最后才问人</li>
+        <li><b>禁止</b> — 询问常识性问题（npm 怎么装、py 脚本怎么跑等）</li>
+        <li><b>禁止</b> — 辱骂群员或管理员，违者警告，再犯移出</li>
+        <li><b>鸣谢</b> — 感谢各位大佬提供的 http 漏洞与 miniapp 开发端</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <p class="motto">海内存知己，天涯若比邻</p>
+      <p>POSC · PenOSCrack — 仅供学习与技术探讨，与有道官方无关</p>
+    </div>
+  </footer>
+
+  <!-- 独立JavaScript文件 -->
+  <script src="js/script.js"></script>
+</body>
+</html>
