@@ -47,6 +47,10 @@ a {
   text-decoration: none;
 }
 
+a:hover {
+  text-decoration: none;
+}
+
 .wrap {
   max-width: 1080px;
   margin: 0 auto;
@@ -299,10 +303,12 @@ section {
   font-size: 14px;
   color: var(--acc);
   word-break: break-all;
+  text-decoration: none;
 }
 
 .card a.link:hover {
-  text-decoration: underline;
+  text-decoration: none;
+  opacity: 0.85;
 }
 
 .btn-detail {
@@ -314,12 +320,14 @@ section {
   border: 1px solid var(--acc);
   border-radius: 8px;
   transition: 0.2s ease;
+  text-decoration: none;
 }
 
 .btn-detail:hover {
   background: var(--acc);
   color: #06121a;
   box-shadow: 0 4px 12px rgba(91, 140, 255, 0.25);
+  text-decoration: none;
 }
 
 .prin {
@@ -389,10 +397,12 @@ section {
   color: var(--acc);
   margin-top: 14px;
   word-break: break-all;
+  text-decoration: none;
 }
 
 .proj a.link:hover {
-  text-decoration: underline;
+  text-decoration: none;
+  opacity: 0.85;
 }
 
 .repo-loading, .repo-error {
