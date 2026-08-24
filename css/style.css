@@ -451,7 +451,17 @@ section {
 footer {
   padding: 40px 0;
   text-align: center;
-  color: var(--dim);
-  font-size: 13px;
   border-top: 1px solid var(--line);
+}
+
+footer .footer-main {
+  color: var(--dim);
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+footer .footer-sub {
+  color: var(--dim);
+  font-size: 12px;
+  opacity: 0.8;
 }
