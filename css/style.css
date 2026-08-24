@@ -295,6 +295,16 @@ section {
   flex: 1;
 }
 
+.card a.link {
+  font-size: 14px;
+  color: var(--acc);
+  word-break: break-all;
+}
+
+.card a.link:hover {
+  text-decoration: underline;
+}
+
 .btn-detail {
   display: inline-block;
   padding: 6px 16px;
