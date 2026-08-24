@@ -1,3 +1,4 @@
+// 打字机效果
 (function() {
   var lines = [
     'POSC 是一个公益、开源的技术研究社区。',
@@ -31,6 +32,7 @@
   tick();
 })();
 
+// 主题切换
 (function() {
   var btn = document.getElementById('theme-btn');
   var root = document.documentElement;
@@ -57,6 +59,7 @@
   };
 })();
 
+// GitHub 仓库加载
 (function() {
   var container = document.getElementById('repo-container');
   var org = 'penosext';
@@ -130,4 +133,32 @@
         </div>`;
       console.warn('GitHub API 加载失败:', err);
     });
+})();
+
+// 监听滚动：向下滑动隐藏导航栏，向上滑动自动弹出
+(function() {
+  var navbar = document.getElementById('navbar');
+  if (!navbar) return;
+
+  var lastScrollTop = 0;
+  var threshold = 10;
+
+  window.addEventListener('scroll', function() {
+    var scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+
+    if (scrollTop <= 50) {
+      navbar.classList.remove('nav-hidden');
+      lastScrollTop = scrollTop;
+      return;
+    }
+
+    if (Math.abs(lastScrollTop - scrollTop) >= threshold) {
+      if (scrollTop > lastScrollTop) {
+        navbar.classList.add('nav-hidden');
+      } else {
+        navbar.classList.remove('nav-hidden');
+      }
+      lastScrollTop = scrollTop;
+    }
+  }, { passive: true });
 })();
