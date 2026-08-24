@@ -4,13 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>POSC · PenOS 开放研究社区</title>
-  <!-- Google Material Icons -->
   <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
-  <!-- 独立CSS文件 -->
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <!-- 导航栏 -->
   <nav>
     <div class="wrap">
       <a class="logo" href="#">POSC</a>
@@ -18,6 +15,7 @@
         <li><a href="#about">关于</a></li>
         <li><a href="#principles">纲领</a></li>
         <li><a href="#projects">项目</a></li>
+        <li><a href="#extended-services">拓展服务</a></li>
         <li><a href="#community">加入</a></li>
       </ul>
       <button id="theme-btn" aria-label="切换主题">
@@ -26,18 +24,12 @@
     </div>
   </nav>
 
-  <!-- 首屏 Hero -->
   <header>
     <div class="grid-bg"></div>
     <div class="wrap">
       <span class="tag">PenOS 开放研究社区</span>
       <h1>探索词典笔的<br><span>另一种可能</span></h1>
-      <!-- 打字机容器 - 固定高度 -->
-      <div class="typer-wrapper">
-        <p class="sub">
-          <span id="typer"></span><span class="caret">|</span>
-        </p>
-      </div>
+      <p class="sub"><span id="typer"></span><span class="caret">|</span></p>
       <div class="btns">
         <a class="btn btn-p" href="#community">加入社区</a>
         <a class="btn btn-g" href="#projects">看看项目</a>
@@ -45,7 +37,6 @@
     </div>
   </header>
 
-  <!-- 关于我们 -->
   <section id="about">
     <div class="wrap">
       <h2 class="sec-h">我们在做什么</h2>
@@ -75,7 +66,6 @@
     </div>
   </section>
 
-  <!-- 社区纲领 -->
   <section id="principles" style="background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
     <div class="wrap">
       <h2 class="sec-h">社区纲领</h2>
@@ -90,24 +80,44 @@
     </div>
   </section>
 
-  <!-- 项目区域 -->
   <section id="projects">
     <div class="wrap">
       <h2 class="sec-h">项目</h2>
       <p class="sec-d">来自 <a href="https://github.com/penosext" target="_blank" style="color:var(--acc);">github.com/penosext</a> 的公开仓库</p>
       <div class="proj" id="repo-container">
-        <div class="repo-loading">⏳ 正在加载仓库列表 ...</div>
+        <div class="repo-loading">
+          <span class="material-icons status-icon spin">hourglass_empty</span>
+          <span>正在加载仓库列表 ...</span>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- 社区加入 -->
+  <section id="extended-services" style="background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <h2 class="sec-h">拓展服务与设备生态</h2>
+      <p class="sec-d">探索除了 PenOS 之外的更多智能硬件与 AI 交互体系。</p>
+      <div class="cards">
+        <div class="card">
+          <div class="ic"><span class="material-icons">smart_toy</span></div>
+          <h3>阿尔法蛋 (AlphaEgg)</h3>
+          <p>研究淘云科技硬件固件机制，探索智能词典笔与儿童机器人应用的旁路加载、协议分析与本地化功能增强。</p>
+        </div>
+        <div class="card">
+          <div class="ic"><span class="material-icons">record_voice_over</span></div>
+          <h3>科大讯飞 (iFLYTEK)</h3>
+          <p>基于讯飞星火大模型与智能硬件接口，适配多端 AI 能力，探索录音笔、翻译机与学习机的深层交互与调试可能性。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section id="community" class="comm">
     <div class="wrap comm-grid">
       <div>
         <h2 class="sec-h">加入我们</h2>
         <p class="sec-d">QQ 群，唯一入口。</p>
-        <div class="qq">1004342178</div>
+        <div class="qq">961114239</div>
         <p class="note">加群前请先阅读教程。我们无义务教授工具的基础用法。</p>
       </div>
       <ul class="rules">
@@ -121,12 +131,10 @@
 
   <footer>
     <div class="wrap">
-      <p class="motto">海内存知己，天涯若比邻</p>
       <p>POSC · PenOSCrack — 仅供学习与技术探讨，与有道官方无关</p>
     </div>
   </footer>
 
-  <!-- 独立JavaScript文件 -->
   <script src="js/script.js"></script>
 </body>
 </html>

@@ -1,8 +1,8 @@
 (function() {
-  // 打字机效果
   var lines = [
     'POSC 是一个公益、开源的技术研究社区。',
     '我们研究 PenOS 系统机制，开发第三方 miniapp。',
+    '探索阿尔法蛋、科大讯飞等智能硬件的更多可能性。',
     '让设备物尽其用。仅供学习与技术探讨。',
     '海内存知己，天涯若比邻。'
   ];
@@ -31,7 +31,6 @@
   tick();
 })();
 
-// 主题切换
 (function() {
   var btn = document.getElementById('theme-btn');
   var root = document.documentElement;
@@ -58,13 +57,11 @@
   };
 })();
 
-// 从 GitHub API 获取 penosext 组织的公开仓库（屏蔽指定仓库）
 (function() {
   var container = document.getElementById('repo-container');
   var org = 'penosext';
   var apiUrl = 'https://api.github.com/orgs/' + org + '/repos?sort=updated&per_page=20';
   
-  // 要屏蔽的仓库名列表
   var blockedRepos = ['youdao-pen-loli', 'YDpen-3rd-applist'];
 
   fetch(apiUrl)
@@ -76,17 +73,24 @@
     })
     .then(function(data) {
       if (!Array.isArray(data) || data.length === 0) {
-        container.innerHTML = '<div class="repo-loading">✨ 该组织暂无公开仓库</div>';
+        container.innerHTML = `
+          <div class="repo-loading">
+            <span class="material-icons status-icon">auto_awesome</span>
+            <span>该组织暂无公开仓库</span>
+          </div>`;
         return;
       }
 
-      // 过滤掉被屏蔽的仓库
       var filteredData = data.filter(function(repo) {
         return !blockedRepos.includes(repo.name);
       });
 
       if (filteredData.length === 0) {
-        container.innerHTML = '<div class="repo-loading">✨ 暂无可见的公开仓库</div>';
+        container.innerHTML = `
+          <div class="repo-loading">
+            <span class="material-icons status-icon">auto_awesome</span>
+            <span>暂无可见的公开仓库</span>
+          </div>`;
         return;
       }
 
@@ -102,7 +106,9 @@
           <div class="card">
             <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:6px;">
               <h3 style="font-size:18px;margin:0;">${repo.name}</h3>
-              <span class="repo-star">⭐ ${starCount}</span>
+              <span class="repo-star">
+                <span class="material-icons">star</span> ${starCount}
+              </span>
             </div>
             <div style="margin-bottom:10px;display:flex;align-items:center;flex-wrap:wrap;gap:4px;">
               <span class="badge" style="margin-bottom:0;">public</span>
@@ -117,7 +123,11 @@
       container.innerHTML = html;
     })
     .catch(function(err) {
-      container.innerHTML = '<div class="repo-error">⚠️ 无法加载仓库：' + err.message + '</div>';
+      container.innerHTML = `
+        <div class="repo-error">
+          <span class="material-icons status-icon">warning</span>
+          <span>无法加载仓库：${err.message}</span>
+        </div>`;
       console.warn('GitHub API 加载失败:', err);
     });
 })();
