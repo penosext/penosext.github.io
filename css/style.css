@@ -258,6 +258,8 @@ section {
   border-radius: 16px;
   padding: 28px;
   transition: 0.25s;
+  display: flex;
+  flex-direction: column;
 }
 
 .card:hover {
@@ -290,6 +292,24 @@ section {
 .card p {
   color: var(--dim);
   font-size: 14px;
+  flex: 1;
+}
+
+.btn-detail {
+  display: inline-block;
+  padding: 6px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--acc);
+  border: 1px solid var(--acc);
+  border-radius: 8px;
+  transition: 0.2s ease;
+}
+
+.btn-detail:hover {
+  background: var(--acc);
+  color: #06121a;
+  box-shadow: 0 4px 12px rgba(91, 140, 255, 0.25);
 }
 
 .prin {
