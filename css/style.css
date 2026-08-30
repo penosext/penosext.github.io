@@ -512,3 +512,168 @@ footer .footer-sub {
   font-size: 12px;
   opacity: 0.8;
 }
+
+/* ========== 文档页面（unlock.html）样式 ========== */
+.doc-container {
+  padding: 100px 0 60px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.doc-header {
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 24px;
+  margin-bottom: 32px;
+}
+
+.doc-header h1 {
+  font-size: clamp(28px, 5vw, 42px);
+  margin-bottom: 16px;
+}
+
+.doc-meta {
+  color: var(--dim);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.doc-content h2 {
+  font-size: 24px;
+  margin: 40px 0 16px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--line);
+  color: var(--txt);
+}
+
+.doc-content h3 {
+  font-size: 18px;
+  margin: 28px 0 12px;
+  color: var(--acc);
+  display: flex;
+  align-items: center;
+}
+
+.doc-content h4 {
+  font-size: 16px;
+  margin: 20px 0 10px;
+}
+
+.doc-content p {
+  margin-bottom: 16px;
+  color: var(--txt);
+}
+
+.doc-content ul,
+.doc-content ol {
+  margin: 0 0 16px 24px;
+  color: var(--txt);
+}
+
+.doc-content li {
+  margin-bottom: 6px;
+}
+
+.doc-content blockquote {
+  background: var(--card);
+  border-left: 4px solid var(--acc);
+  padding: 12px 18px;
+  margin: 20px 0;
+  border-radius: 0 8px 8px 0;
+  color: var(--dim);
+}
+
+.doc-content pre {
+  background: var(--bg2);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 16px;
+  overflow-x: auto;
+  margin: 16px 0 24px;
+  font-family: Consolas, Monaco, "Courier New", monospace;
+  font-size: 14px;
+}
+
+.doc-content code {
+  background: var(--ic-bg);
+  color: var(--acc2);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: Consolas, Monaco, "Courier New", monospace;
+  font-size: 14px;
+}
+
+.doc-content pre code {
+  background: transparent;
+  color: inherit;
+  padding: 0;
+}
+
+.doc-content img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  margin: 16px 0;
+}
+
+.doc-content details {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 14px 18px;
+  margin: 16px 0 24px;
+}
+
+.doc-content summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--acc);
+  display: flex;
+  align-items: center;
+}
+
+.doc-content details[open] summary {
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--line);
+}
+
+/* 文档辅助图标颜色（沿用 unlock.css 中的定义） */
+.doc-icon {
+  vertical-align: middle;
+  font-size: 20px;
+  margin-right: 4px;
+}
+
+.inline-icon {
+  font-size: 18px;
+  color: var(--dim);
+}
+
+.icon-size-20 {
+  font-size: 20px;
+}
+
+.icon-blue {
+  color: var(--acc);
+}
+
+.icon-warn {
+  color: var(--warn);
+}
+
+.icon-tip {
+  color: #f59e0b;
+}
+
+.icon-error {
+  color: var(--acc2);
+}
+
+.icon-check {
+  color: var(--green);
+}
+
+.link-acc {
+  color: var(--acc);
+}
