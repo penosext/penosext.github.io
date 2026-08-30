@@ -1,5 +1,8 @@
-// 打字机效果
+// 打字机效果（增加元素存在性检查）
 (function() {
+  var el = document.getElementById('typer');
+  if (!el) return;
+
   var lines = [
     'POSC 是一个公益、开源的技术研究社区。',
     '我们研究 PenOS 系统机制，开发第三方 miniapp。',
@@ -7,7 +10,6 @@
     '让设备物尽其用。仅供学习与技术探讨。',
     '海内存知己，天涯若比邻。'
   ];
-  var el = document.getElementById('typer');
   var li = 0, ci = 0, del = false;
 
   function tick() {
@@ -35,6 +37,7 @@
 // 主题切换
 (function() {
   var btn = document.getElementById('theme-btn');
+  if (!btn) return;
   var root = document.documentElement;
 
   function applyTheme(t) {
@@ -59,9 +62,10 @@
   };
 })();
 
-// GitHub 仓库加载
+// GitHub 仓库加载（增加容器存在性检查）
 (function() {
   var container = document.getElementById('repo-container');
+  if (!container) return;
   var org = 'penosext';
   var apiUrl = 'https://api.github.com/orgs/' + org + '/repos?sort=updated&per_page=20';
   

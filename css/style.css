@@ -42,7 +42,6 @@ body {
   overflow-x: hidden;
 }
 
-/* 移除所有超链接下划线 */
 a {
   color: inherit;
   text-decoration: none;
@@ -70,7 +69,6 @@ nav {
   transition: transform 0.3s ease-in-out;
 }
 
-/* 隐藏导航栏样式 */
 nav.nav-hidden {
   transform: translateY(-100%);
 }
@@ -638,7 +636,7 @@ footer .footer-sub {
   border-bottom: 1px solid var(--line);
 }
 
-/* 文档辅助图标颜色（沿用 unlock.css 中的定义） */
+/* 文档辅助图标颜色 */
 .doc-icon {
   vertical-align: middle;
   font-size: 20px;
@@ -676,4 +674,9 @@ footer .footer-sub {
 
 .link-acc {
   color: var(--acc);
+}
+
+/* 导航当前页高亮 */
+.nav-active {
+  color: var(--txt) !important;
 }
